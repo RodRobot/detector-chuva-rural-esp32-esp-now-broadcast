@@ -1,0 +1,1 @@
+# detector-chuva-rural-esp32-esp-now-broadcast
