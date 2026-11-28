@@ -1,4 +1,4 @@
-🌧️ Detector de Chuva Rural com ESP32 e ESP-NOW Broadcast
+Detector de Chuva Rural com ESP32 e ESP-NOW Broadcast
 
 Projeto desenvolvido pela RodRobot para detectar a presença de chuva utilizando o sensor FC-37 e transmitir alertas sem fio para vários dispositivos ESP32 por meio da comunicação ESP-NOW Broadcast.
 
