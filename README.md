@@ -162,9 +162,7 @@ Este projeto pode ser utilizado como base para:
 
 ## 📺 Vídeo do projeto
 
-Acompanhe os projetos e demonstrações no canal RodRobot:
-
-[Canal RodRobot no YouTube](https://www.youtube.com/@RodRobot)(https://www.youtube.com/watch?v=dNxa9u7WaWM&t=4s)
+[![Detector de Chuva Rural com ESP32](https://img.youtube.com/vi/dNxa9u7WaWM/maxresdefault.jpg)](https://www.youtube.com/watch?v=dNxa9u7WaWM&t=4s)
 
 ## 🌐 Blog RodRobot
 
