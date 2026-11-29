@@ -164,7 +164,7 @@ Este projeto pode ser utilizado como base para:
 
 Acompanhe os projetos e demonstrações no canal RodRobot:
 
-[Canal RodRobot no YouTube](https://www.youtube.com/@RodRobot)
+[[Canal RodRobot no YouTube](https://www.youtube.com/@RodRobot)](https://www.youtube.com/watch?v=dNxa9u7WaWM&t=4s)
 
 ## 🌐 Blog RodRobot
 
